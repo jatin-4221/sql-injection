@@ -48,7 +48,7 @@ def user():
             "rows": rows
         })
     except Exception as e:
-        # Return the error string to make the vulnerability obvious in this demo
+        # Return the error string 
         return jsonify({
             "query": query,
             "error": str(e)
